@@ -1,0 +1,33 @@
+import { Nav } from '@/components/nav'
+import { Hero } from '@/components/sections/hero'
+import { Problem } from '@/components/sections/problem'
+import { Solution } from '@/components/sections/solution'
+import { ProductShowcase } from '@/components/sections/product-showcase'
+import { WhyEnso } from '@/components/sections/why-enso'
+import { WhatEnsoIs } from '@/components/sections/what-enso-is'
+import { FAQ } from '@/components/sections/faq'
+import { DesignPartner } from '@/components/sections/design-partner'
+import { Footer } from '@/components/sections/footer'
+
+export default function LandingPage() {
+  return (
+    <div className="min-h-screen">
+      <Nav />
+      <main>
+        <Hero />
+        <Problem />
+        <Solution />
+        <ProductShowcase />
+        <WhyEnso />
+        <WhatEnsoIs />
+        <section id="faq">
+          <FAQ />
+        </section>
+        <section id="design-partner">
+          <DesignPartner />
+        </section>
+      </main>
+      <Footer />
+    </div>
+  )
+}
